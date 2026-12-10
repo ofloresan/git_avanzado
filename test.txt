@@ -1,1 +1,4 @@
+<<<<<<< HEAD
 Cambio realizado en main
+Cambio realizado en nueva-rama
+>>>>>>> nueva-rama
